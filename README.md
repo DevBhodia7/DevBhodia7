@@ -24,13 +24,13 @@ A per-frame CNN, a GRU and a continuous-time CfC network compared on RUGD terrai
 ## Other work
 
 - **[Vantage Vision](https://www.vantagevision.ai):** founder and lead engineer of Halo, an AI wearable for blind and visually impaired users. On-device object detection, OCR and LiDAR and time-of-flight ranging turn into audio and haptic feedback, tested with the Al Noor Centre. Backed by an AED 50,000 grant from the Expo City Dubai Foundation.
-- **Publication:** first author, IEEE ICEEE 2025, on an attention-enhanced CNN with wavelet denoising for through-wall human activity recognition using Wi-Fi CSI.
-- **[ExoHand (ORVYN)](https://exohand-project-main.vercel.app/):** an EMG-controlled assistive hand for stroke rehabilitation, built by a five-person team, with my mixed-reality therapy game; UOWD Emerging Project of Excellence.
+- **[Publication](https://github.com/DevBhodia7/wifi-csi-har):** first author at ICEEE 2025 (IEEE), on an attention-enhanced CNN with wavelet denoising for through-wall human activity recognition using Wi-Fi CSI. The repository summarises the method and results.
+- **[ExoHand (ORVYN)](https://github.com/DevBhodia7/exohand-emg-classifier):** an EMG-controlled assistive hand for stroke rehabilitation, built by a five-person team, with my mixed-reality therapy game; UOWD Emerging Project of Excellence. [Live site](https://exohand-project-main.vercel.app/).
 - **Agent tooling:** Agent Oasis, a hierarchy of Claude agents served locally, and a GPU job runner that lets an AI agent run and log training jobs on its own.
 
 ## Recognition
 
-Red Bull Basement 2026: UAE National Winner and World Finalist · Mohammed bin Rashid Innovation Trailblazers 2026: 3rd place
+Red Bull Basement 2026: UAE National Winner and World Finalist · Mohammed bin Rashid Innovation Fund, Innovation Trailblazers 2026: 3rd place
 
 ## Tools
 
